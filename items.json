@@ -1,0 +1,48 @@
+{
+  "updated": "2026-12-12",
+  "channel": {
+    "youtube": "https://www.youtube.com/@picktem_lab_kr",
+    "instagram": "https://www.instagram.com/picktem_lab_kr"
+  },
+  "items": [
+    {
+      "id": 1,
+      "date": "2026-12-12",
+      "name": "프리라벨 무선 차량용 진공 청소기 에어건, 블랙, LS-3000",
+      "short": "무선 차량용 진공 청소기 에어건",
+      "keywords": "프리라벨 FREELABEL 청소기 에어건 차량용 진공 진공청소기 LS-3000",
+      "price": 23890,
+      "listPrice": 34800,
+      "discount": 31,
+      "image": "assets/item1.png",
+      "link": "https://link.coupang.com/a/jpi2AelpkW",
+      "tags": ["차량용", "청소기"]
+    },
+    {
+      "id": 2,
+      "date": "2026-12-12",
+      "name": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
+      "short": "PTC 타워 리모컨 온풍기",
+      "keywords": "홈플래닛 온풍기 PTC 타워 리모컨 DQ2133R 난방 가습기 겸용",
+      "price": 39990,
+      "listPrice": 111000,
+      "discount": 63,
+      "image": "assets/item2.png",
+      "link": "https://link.coupang.com/a/jpi4s85N0u",
+      "tags": ["계절가전", "온풍기"]
+    },
+    {
+      "id": 3,
+      "date": "2026-12-12",
+      "name": "신지모루 LED 8색 앰비언트 맥세이프 차량용 고속 무선충전 거치대, 블랙, M-Circle",
+      "short": "LED 8색 앰비언트 맥세이프 차량용 거치대",
+      "keywords": "신지모루 거치대 맥세이프 맥세이프거치대 무선충전 차량용 LED 앰비언트 M-Circle",
+      "price": 18900,
+      "listPrice": 38900,
+      "discount": 51,
+      "image": "assets/item3.png",
+      "link": "https://link.coupang.com/a/jpi6Buwvim",
+      "tags": ["차량용", "거치대"]
+    }
+  ]
+}
