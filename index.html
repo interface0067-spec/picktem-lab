@@ -310,7 +310,8 @@
     if (!q) return true;
     if (/^\d+$/.test(q)) {
       var n = parseInt(q, 10);
-      if (it.id === n || pad3(it.id) === q) return true;
+      /* 숫자만 입력하면 번호 검색으로만 처리 (“1”, “001”, “#1” 모두 #001) */
+      return it.id === n || pad3(it.id) === q;
     }
     var hay = norm([it.name, it.short, it.keywords, (it.tags || []).join(' ')].join(' '));
     var tokens = q.split(/\s+/).filter(Boolean);
