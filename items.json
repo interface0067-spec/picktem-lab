@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -16,7 +16,10 @@
       "discount": 31,
       "image": "assets/item1.png",
       "link": "https://link.coupang.com/a/jpi2AelpkW",
-      "tags": ["차량용", "청소기"]
+      "tags": [
+        "차량용",
+        "청소기"
+      ]
     },
     {
       "id": 2,
@@ -29,7 +32,10 @@
       "discount": 63,
       "image": "assets/item2.png",
       "link": "https://link.coupang.com/a/jpi4s85N0u",
-      "tags": ["계절가전", "온풍기"]
+      "tags": [
+        "계절가전",
+        "온풍기"
+      ]
     },
     {
       "id": 3,
@@ -42,7 +48,58 @@
       "discount": 51,
       "image": "assets/item3.png",
       "link": "https://link.coupang.com/a/jpi6Buwvim",
-      "tags": ["차량용", "거치대"]
+      "tags": [
+        "차량용",
+        "거치대"
+      ]
+    },
+    {
+      "id": 4,
+      "date": "2026-12-13",
+      "name": "홈플래닛 초음파 가습기 4L, RD210/화이트&그레이",
+      "short": "초음파 가습기 4L (상부급수)",
+      "keywords": "홈플래닛 가습기 초음파 가습기 4L RD210 상부급수 겨울가습기",
+      "price": 23690,
+      "listPrice": 38990,
+      "discount": 39,
+      "image": "assets/item4.png",
+      "link": "https://link.coupang.com/a/jrcXb8mSya",
+      "tags": [
+        "계절가전",
+        "가습기"
+      ]
+    },
+    {
+      "id": 5,
+      "date": "2026-12-13",
+      "name": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh, SPE-B2DHWP01, 블랙",
+      "short": "양면발열 손난로 보조배터리",
+      "keywords": "스피디 손난로 보조배터리 양면발열 충전식 핫팩 5200mAh",
+      "price": 8990,
+      "listPrice": 29660,
+      "discount": 69,
+      "image": "assets/item5.png",
+      "link": "https://link.coupang.com/a/jrcYIgY8Hc",
+      "tags": [
+        "모바일",
+        "손난로"
+      ]
+    },
+    {
+      "id": 6,
+      "date": "2026-12-13",
+      "name": "탐사 차량용 성에방지 커버 블랙박스 앞유리용 눈덮개 + 보관용 가방(블랙박스 녹화가능)",
+      "short": "차량용 성에방지 커버 (블랙박스형)",
+      "keywords": "탐사 성에방지커버 차량용 앞유리 눈덮개 성애방지 커버",
+      "price": 7590,
+      "listPrice": 10900,
+      "discount": 30,
+      "image": "assets/item6.png",
+      "link": "https://link.coupang.com/a/jrcZ2T4ami",
+      "tags": [
+        "차량용",
+        "겨울용품"
+      ]
     }
   ]
 }
