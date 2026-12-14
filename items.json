@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -99,6 +99,86 @@
       "tags": [
         "차량용",
         "겨울용품"
+      ]
+    },
+    {
+      "id": 7,
+      "date": "2026-12-14",
+      "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, M (100 x 180 cm)",
+      "short": "탄소열선 고급 전기요 (북극곰 M)",
+      "keywords": "한일의료기 전기요 탄소열선 전기장판 겨울 침구 HL-D205 북극곰",
+      "price": 27900,
+      "listPrice": 79500,
+      "discount": 64,
+      "image": "assets/item7.png",
+      "link": "https://link.coupang.com/a/jsRrYKYaKy",
+      "tags": [
+        "침구",
+        "전기요"
+      ]
+    },
+    {
+      "id": 8,
+      "date": "2026-12-14",
+      "name": "키친아트 솔리드 전기주전자, KAEK-B1500FT",
+      "short": "키친아트 솔리드 전기주전자",
+      "keywords": "키친아트 전기주전자 전기포트 무선포트 KAEK-B1500FT",
+      "price": 10400,
+      "listPrice": 25900,
+      "discount": 59,
+      "image": "assets/item8.png",
+      "link": "https://link.coupang.com/a/jsRBpVB00G",
+      "tags": [
+        "주방",
+        "전기포트"
+      ]
+    },
+    {
+      "id": 9,
+      "date": "2026-12-14",
+      "name": "DS 차량용 온풍기 12V/24V 2단 온도조절 360도 회전 자동차 히터, 블랙, V12",
+      "short": "12V 차량용 온풍기 히터",
+      "keywords": "차량용 온풍기 히터 12V 24V 자동차 히터 PTC",
+      "price": 14600,
+      "listPrice": 77990,
+      "discount": 81,
+      "image": "assets/item9.png",
+      "link": "https://link.coupang.com/a/jsRy0dE9ds",
+      "tags": [
+        "차량용",
+        "히터"
+      ]
+    },
+    {
+      "id": 10,
+      "date": "2026-12-14",
+      "name": "제스파 국내제조 전기 온열 찜질기, SHP6751, 곰돌이네이비",
+      "short": "제스파 전기 온열 찜질기",
+      "keywords": "제스파 전기찜질기 온열 찜질기 허리 찜질 SHP6751",
+      "price": 35400,
+      "listPrice": 76000,
+      "discount": 53,
+      "image": "assets/item10.png",
+      "link": "https://link.coupang.com/a/jsREvIumTk",
+      "tags": [
+        "건강",
+        "찜질기"
+      ]
+    },
+    {
+      "id": 11,
+      "date": "2026-12-14",
+      "name": "홈플래닛 스팀다리미 컴팩트 핸디형, 화이트, LC203",
+      "short": "홈플래닛 컴팩트 핸디 스팀다리미",
+      "keywords": "홈플래닛 스팀다리미 핸디형 컴팩트 LC203 의류관리",
+      "price": 17110,
+      "listPrice": 37500,
+      "discount": 54,
+      "image": "assets/item11.png",
+      "link": "https://link.coupang.com/a/jsRGPYI44G",
+      "tags": [
+        "가전",
+        "스팀다리미"
       ]
     }
   ]
