@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -179,6 +179,86 @@
       "tags": [
         "가전",
         "스팀다리미"
+      ]
+    },
+    {
+      "id": 12,
+      "date": "2026-12-15",
+      "name": "홈플래닛 에어프라이어 5L, 블랙, KZ-5001",
+      "short": "홈플래닛 에어프라이어 5L",
+      "keywords": "에어프라이어 5L 대용량 홈플래닛",
+      "price": 39990,
+      "listPrice": 125820,
+      "discount": 68,
+      "image": "assets/item12.png",
+      "link": "https://link.coupang.com/a/juwC6YCu8O",
+      "tags": [
+        "주방가전",
+        "에어프라이어"
+      ]
+    },
+    {
+      "id": 13,
+      "date": "2026-12-15",
+      "name": "하늬홈 무선 차량용 핸드형 진공청소기, 블랙, YT-M2050A",
+      "short": "하늬홈 무선 차량용 청소기",
+      "keywords": "차량용 청소기 무선 핸드형 진공",
+      "price": 11900,
+      "listPrice": 49900,
+      "discount": 76,
+      "image": "assets/item13.png",
+      "link": "https://link.coupang.com/a/juwEwO0SSi",
+      "tags": [
+        "차량용품",
+        "청소기"
+      ]
+    },
+    {
+      "id": 14,
+      "date": "2026-12-15",
+      "name": "KLIFE 고속충전 대용량 보조배터리 20000mAh PD 22.5W QC3.0 잔량표시, 블랙, PD-Q2",
+      "short": "KLIFE 20000mAh 보조배터리",
+      "keywords": "보조배터리 20000mAh 고속충전",
+      "price": 18800,
+      "listPrice": 56800,
+      "discount": 66,
+      "image": "assets/item14.png",
+      "link": "https://link.coupang.com/a/juwF0l6MIm",
+      "tags": [
+        "모바일",
+        "보조배터리"
+      ]
+    },
+    {
+      "id": 15,
+      "date": "2026-12-15",
+      "name": "FASEN 보들보들 프리미엄 무릎담요 극세사 밍크 소파 캠핑 차량 담요 담요 블랭킷",
+      "short": "FASEN 극세사 무릎담요",
+      "keywords": "극세사 담요 무릎담요 밍크 블랭킷",
+      "price": 9900,
+      "listPrice": 33900,
+      "discount": 70,
+      "image": "assets/item15.png",
+      "link": "https://link.coupang.com/a/juwuYJKKcK",
+      "tags": [
+        "침구",
+        "담요"
+      ]
+    },
+    {
+      "id": 16,
+      "date": "2026-12-15",
+      "name": "샤오미 레드미 버즈 6 플레이 블루투스 이어폰, M2420E1, 핑크",
+      "short": "샤오미 레드미 버즈 6 플레이",
+      "keywords": "샤오미 레드미 버즈 블루투스 이어폰",
+      "price": 12600,
+      "listPrice": 48800,
+      "discount": 74,
+      "image": "assets/item16.png",
+      "link": "https://link.coupang.com/a/juwxHuslFc",
+      "tags": [
+        "가전",
+        "이어폰"
       ]
     }
   ]
