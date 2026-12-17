@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -259,6 +259,86 @@
       "tags": [
         "가전",
         "이어폰"
+      ]
+    },
+    {
+      "id": 17,
+      "date": "2026-12-17",
+      "name": "라뷰드 2개 세트 슬림핏 프릴 골지 니트 목폴라 데일리 목티",
+      "short": "라뷰드 1+1 프릴 골지 목폴라",
+      "keywords": "라뷰드 목폴라 골지니트 프릴 목폴라 니트 2개세트",
+      "price": 19800,
+      "listPrice": 95240,
+      "discount": 79,
+      "image": "assets/item17.png",
+      "link": "https://link.coupang.com/a/jxOvzaoIdo",
+      "tags": [
+        "패션",
+        "니트"
+      ]
+    },
+    {
+      "id": 18,
+      "date": "2026-12-17",
+      "name": "알뜨리 트리플 원터치 난방텐트",
+      "short": "알뜨리 원터치 난방텐트",
+      "keywords": "알뜨리 난방텐트 원터치 텐트 침대텐트",
+      "price": 22110,
+      "listPrice": 41470,
+      "discount": 46,
+      "image": "assets/item18.png",
+      "link": "https://link.coupang.com/a/jxOyhKqnK0",
+      "tags": [
+        "생활",
+        "난방"
+      ]
+    },
+    {
+      "id": 19,
+      "date": "2026-12-17",
+      "name": "ELLE PARIS 프로바이오티크 세라마이드 속보습 크림, 100g, 1개",
+      "short": "ELLE PARIS 세라마이드 크림 100g",
+      "keywords": "엘르 세라마이드 크림 보습크림 프로바이오틱",
+      "price": 6990,
+      "listPrice": 26000,
+      "discount": 73,
+      "image": "assets/item19.png",
+      "link": "https://link.coupang.com/a/jxOCgnOYj6",
+      "tags": [
+        "뷰티",
+        "보습"
+      ]
+    },
+    {
+      "id": 20,
+      "date": "2026-12-17",
+      "name": "샤바스 논슬립 어깨뿔방지 옷걸이, 그레이, 50개",
+      "short": "샤바스 논슬립 옷걸이 50개",
+      "keywords": "샤바스 옷걸이 논슬립 어깨뿔방지",
+      "price": 20920,
+      "listPrice": 35900,
+      "discount": 41,
+      "image": "assets/item20.png",
+      "link": "https://link.coupang.com/a/jxODCnAgUe",
+      "tags": [
+        "생활",
+        "정리"
+      ]
+    },
+    {
+      "id": 21,
+      "date": "2026-12-17",
+      "name": "스위스톤 대용량 노트북 백팩 확장형 ST4D18",
+      "short": "스위스톤 확장형 노트북 백팩",
+      "keywords": "스위스톤 백팩 노트북가방 확장형",
+      "price": 29800,
+      "listPrice": 98000,
+      "discount": 70,
+      "image": "assets/item21.png",
+      "link": "https://link.coupang.com/a/jxOA3Vhapg",
+      "tags": [
+        "패션",
+        "가방"
       ]
     }
   ]
