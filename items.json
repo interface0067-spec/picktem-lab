@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -419,6 +419,86 @@
       "tags": [
         "패션",
         "겨울"
+      ]
+    },
+    {
+      "id": 27,
+      "date": "2026-12-19",
+      "name": "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m, 30개입, 1개",
+      "short": "쿠팡 베이직 3겹 롤 화장지 30롤",
+      "keywords": "화장지 휴지 롤화장지 3겹 쿠팡베이직 30롤",
+      "price": 10890,
+      "listPrice": 18900,
+      "discount": 42,
+      "image": "assets/item27.png",
+      "link": "https://link.coupang.com/a/jA9X3ztfHx",
+      "tags": [
+        "생활용품",
+        "화장지"
+      ]
+    },
+    {
+      "id": 28,
+      "date": "2026-12-19",
+      "name": "헤인느 먼지없는 프리미엄 호텔 수건, 10개, 샌드크림",
+      "short": "헤인느 호텔 수건 10장 (샌드크림)",
+      "keywords": "수건 호텔수건 타월 10장 헤인느 샌드크림",
+      "price": 24800,
+      "listPrice": 220000,
+      "discount": 88,
+      "image": "assets/item28.png",
+      "link": "https://link.coupang.com/a/jA91ANm2V2",
+      "tags": [
+        "생활용품",
+        "수건"
+      ]
+    },
+    {
+      "id": 29,
+      "date": "2026-12-19",
+      "name": "일리윤 세라마이드 아토 집중 바디크림 무향, 500ml, 1개",
+      "short": "일리윤 세라마이드 아토 바디크림 500ml",
+      "keywords": "일리윤 바디크림 세라마이드 아토 무향 500ml",
+      "price": 19940,
+      "listPrice": 34500,
+      "discount": 42,
+      "image": "assets/item29.png",
+      "link": "https://link.coupang.com/a/jA9Zi8vloy",
+      "tags": [
+        "뷰티",
+        "바디크림"
+      ]
+    },
+    {
+      "id": 30,
+      "date": "2026-12-19",
+      "name": "슬립핏 4D 고급 암막 수면안대",
+      "short": "슬립핏 4D 암막 수면안대",
+      "keywords": "수면안대 암막안대 슬립핏 4D 숙면",
+      "price": 5900,
+      "listPrice": 35000,
+      "discount": 83,
+      "image": "assets/item30.png",
+      "link": "https://link.coupang.com/a/jA92BW7uh2",
+      "tags": [
+        "패션",
+        "수면용품"
+      ]
+    },
+    {
+      "id": 31,
+      "date": "2026-12-19",
+      "name": "코멧 국내생산 심플한 팬트리 정리함, 화이트, 6개",
+      "short": "코멧 팬트리 정리함 6개 (화이트)",
+      "keywords": "정리함 팬트리 코멧 수납함 화이트 6개",
+      "price": 10190,
+      "listPrice": 23500,
+      "discount": 56,
+      "image": "assets/item31.png",
+      "link": "https://link.coupang.com/a/jA90fAPAse",
+      "tags": [
+        "주방",
+        "정리용품"
       ]
     }
   ]
