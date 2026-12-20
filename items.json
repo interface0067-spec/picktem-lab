@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -499,6 +499,86 @@
       "tags": [
         "주방",
         "정리용품"
+      ]
+    },
+    {
+      "id": 32,
+      "date": "2026-12-20",
+      "name": "츠바키 프리미엄 볼륨 앤 리페어 샴푸, 2개, 450ml",
+      "short": "츠바키 프리미엄 볼륨 앤 리페어 샴푸 2개",
+      "keywords": "츠바키 샴푸 볼륨 리페어 450ml 2개",
+      "price": 13820,
+      "listPrice": 23000,
+      "discount": 39,
+      "image": "assets/item32.png",
+      "link": "https://link.coupang.com/a/jCOIzw6R3s",
+      "tags": [
+        "뷰티",
+        "샴푸"
+      ]
+    },
+    {
+      "id": 33,
+      "date": "2026-12-20",
+      "name": "아르누보 2027 레트로 탁상 달력, 혼합색상, 1개",
+      "short": "아르누보 2027 레트로 탁상 달력",
+      "keywords": "2027 달력 탁상달력 레트로 아르누보",
+      "price": 3450,
+      "listPrice": 10000,
+      "discount": 65,
+      "image": "assets/item33.png",
+      "link": "https://link.coupang.com/a/jCOKbUGJ4K",
+      "tags": [
+        "문구",
+        "달력"
+      ]
+    },
+    {
+      "id": 34,
+      "date": "2026-12-20",
+      "name": "르까프 방한 소프트플리스 넥워머 LE6O004BLK, 블랙, 2개",
+      "short": "르까프 방한 소프트플리스 넥워머 2개",
+      "keywords": "넥워머 목도리 방한 소프트플리스 르까프 겨울",
+      "price": 3750,
+      "listPrice": 12000,
+      "discount": 68,
+      "image": "assets/item34.png",
+      "link": "https://link.coupang.com/a/jCOLwXn5ie",
+      "tags": [
+        "패션",
+        "방한용품"
+      ]
+    },
+    {
+      "id": 35,
+      "date": "2026-12-20",
+      "name": "NIUFLY 두꺼운 슬라이더 지퍼백 3종 세트 60매 다회용 스탠딩 지퍼백, 1세트, 60개, 혼합",
+      "short": "NIUFLY 슬라이더 지퍼백 3종 60매",
+      "keywords": "지퍼백 냉장고정리 스탠딩 지퍼백 다회용 NIUFLY",
+      "price": 8500,
+      "listPrice": 48500,
+      "discount": 82,
+      "image": "assets/item35.png",
+      "link": "https://link.coupang.com/a/jCOMwLxvfE",
+      "tags": [
+        "주방",
+        "보관용품"
+      ]
+    },
+    {
+      "id": 36,
+      "date": "2026-12-20",
+      "name": "코멧 오래가는 군인핫팩 포켓용 대용량 핫팩 160g, 30개",
+      "short": "코멧 군인핫팩 대용량 160g 30개",
+      "keywords": "핫팩 군인핫팩 포켓용 코멧 대용량 160g 30개",
+      "price": 10990,
+      "listPrice": 20400,
+      "discount": 46,
+      "image": "assets/item36.png",
+      "link": "https://link.coupang.com/a/jCONAfuaGq",
+      "tags": [
+        "겨울",
+        "방한용품"
       ]
     }
   ]
