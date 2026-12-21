@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -579,6 +579,86 @@
       "tags": [
         "겨울",
         "방한용품"
+      ]
+    },
+    {
+      "id": 37,
+      "date": "2026-12-21",
+      "name": "세타필 모이스춰라이징 크림, 550g, 1개",
+      "short": "세타필 모이스춰라이징 크림 550g",
+      "keywords": "세타필 모이스춰라이징 크림 대용량 보습크림 550g",
+      "price": 13450,
+      "listPrice": 30600,
+      "discount": 56,
+      "image": "assets/item37.png",
+      "link": "https://link.coupang.com/a/jEtRdg4o68",
+      "tags": [
+        "스킨케어",
+        "보습크림"
+      ]
+    },
+    {
+      "id": 38,
+      "date": "2026-12-21",
+      "name": "빌리프 모이스춰라이징 립밤, 코랄, 3g, 2개",
+      "short": "빌리프 모이스춰라이징 립밤 코랄 2개",
+      "keywords": "빌리프 립밤 모이스춰라이징 코랄 3g 2개",
+      "price": 19680,
+      "listPrice": 48000,
+      "discount": 59,
+      "image": "assets/item38.png",
+      "link": "https://link.coupang.com/a/jEtSINqpoW",
+      "tags": [
+        "립케어",
+        "립밤"
+      ]
+    },
+    {
+      "id": 39,
+      "date": "2026-12-21",
+      "name": "보몽드 극세사 뉴쏘울 누빔패드, 오션블루",
+      "short": "보몽드 극세사 뉴쏘울 누빔패드",
+      "keywords": "보몽드 극세사 누빔패드 뉴쏘울 침대패드 겨울",
+      "price": 15330,
+      "listPrice": 21900,
+      "discount": 30,
+      "image": "assets/item39.png",
+      "link": "https://link.coupang.com/a/jEtTRVJe0G",
+      "tags": [
+        "침구",
+        "누빔패드"
+      ]
+    },
+    {
+      "id": 40,
+      "date": "2026-12-21",
+      "name": "YEAAYE 사이드 테이블 멀티 레이어 이동식 트롤리 3단, 화이트",
+      "short": "YEAAYE 이동식 트롤리 3단",
+      "keywords": "YEAAYE 이동식 트롤리 3단 사이드 테이블 수납",
+      "price": 8900,
+      "listPrice": 39900,
+      "discount": 77,
+      "image": "assets/item40.png",
+      "link": "https://link.coupang.com/a/jEtUOSkIHk",
+      "tags": [
+        "수납",
+        "트롤리"
+      ]
+    },
+    {
+      "id": 41,
+      "date": "2026-12-21",
+      "name": "벡셀 베이직 알카라인 건전지 AA 24개 + AAA 24개 콤보팩, 48개입, 1세트",
+      "short": "벡셀 베이직 알카라인 건전지 48개 콤보",
+      "keywords": "벡셀 알카라인 건전지 AA AAA 24개 콤보 48개",
+      "price": 12940,
+      "listPrice": 24800,
+      "discount": 47,
+      "image": "assets/item41.png",
+      "link": "https://link.coupang.com/a/jEtV5AtaSW",
+      "tags": [
+        "생활용품",
+        "건전지"
       ]
     }
   ]
