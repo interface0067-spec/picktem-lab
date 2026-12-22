@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -659,6 +659,91 @@
       "tags": [
         "생활용품",
         "건전지"
+      ]
+    },
+    {
+      "id": 42,
+      "date": "2026-12-22",
+      "name": "크리스마스 갓성비 PVC 그린팁 트리 + 오너먼트 + 별토퍼 + 트리스커트 풀세트, 레드실버, 150cm",
+      "short": "크리스마스 트리 풀세트 150cm",
+      "keywords": "크리스마스 트리 풀세트 오너먼트 트리스커트 150cm",
+      "price": 9990,
+      "listPrice": 37900,
+      "discount": 73,
+      "image": "assets/item42.png",
+      "link": "https://link.coupang.com/a/jF8NKt5qLI",
+      "tags": [
+        "크리스마스",
+        "트리",
+        "홈데코"
+      ]
+    },
+    {
+      "id": 43,
+      "date": "2026-12-22",
+      "name": "아이깨끗해 핸드워시 순 파우더향 리필용, 1.8L, 2개",
+      "short": "아이깨끗해 핸드워시 리필 2개",
+      "keywords": "아이깨끗해 핸드워시 리필 파우더향 1.8L",
+      "price": 14920,
+      "listPrice": 29800,
+      "discount": 49,
+      "image": "assets/item43.png",
+      "link": "https://link.coupang.com/a/jF8PiPv8O4",
+      "tags": [
+        "핸드워시",
+        "리필",
+        "생활용품"
+      ]
+    },
+    {
+      "id": 44,
+      "date": "2026-12-22",
+      "name": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬, 30cm, 1개",
+      "short": "알텐바흐 통5중 프라이팬 30cm",
+      "keywords": "알텐바흐 프라이팬 통5중 스텐 인덕션 30cm",
+      "price": 36980,
+      "listPrice": 78530,
+      "discount": 52,
+      "image": "assets/item44.png",
+      "link": "https://link.coupang.com/a/jF8QqKt4uG",
+      "tags": [
+        "주방",
+        "프라이팬",
+        "인덕션"
+      ]
+    },
+    {
+      "id": 45,
+      "date": "2026-12-22",
+      "name": "글라스락 퍼플에디션 원형 도어포켓 밀폐용기, 2개, 720ml",
+      "short": "글라스락 도어포켓 밀폐용기 2개",
+      "keywords": "글라스락 도어포켓 원형 밀폐용기 720ml",
+      "price": 8850,
+      "listPrice": 38100,
+      "discount": 76,
+      "image": "assets/item45.png",
+      "link": "https://link.coupang.com/a/jF8ROs5NEi",
+      "tags": [
+        "주방",
+        "밀폐용기",
+        "글라스락"
+      ]
+    },
+    {
+      "id": 46,
+      "date": "2026-12-22",
+      "name": "몬스터겔 다용도 초강력 실리콘 양면테이프 30mm x 1m, 투명, 2개",
+      "short": "몬스터겔 초강력 양면테이프 2개",
+      "keywords": "몬스터겔 실리콘 양면테이프 초강력 30mm",
+      "price": 9990,
+      "listPrice": 19800,
+      "discount": 49,
+      "image": "assets/item46.png",
+      "link": "https://link.coupang.com/a/jF8Tm74MSq",
+      "tags": [
+        "생활용품",
+        "양면테이프",
+        "문구"
       ]
     }
   ]
