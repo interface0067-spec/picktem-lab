@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -744,6 +744,86 @@
         "생활용품",
         "양면테이프",
         "문구"
+      ]
+    },
+    {
+      "id": 47,
+      "date": "2026-12-23",
+      "name": "센카 퍼펙트 휩 프레시 클렌징 폼, 100g, 3개",
+      "short": "센카 퍼펙트 휩 클렌징 폼 3개",
+      "keywords": "센카 퍼펙트 휩 프레시 클렌징 폼 클렌징폼 세안제",
+      "price": 14400,
+      "listPrice": 26400,
+      "discount": 45,
+      "image": "assets/item47.png",
+      "link": "https://link.coupang.com/a/jHNWmztaHk",
+      "tags": [
+        "뷰티",
+        "클렌징폼"
+      ]
+    },
+    {
+      "id": 48,
+      "date": "2026-12-23",
+      "name": "스카치브라이트 베이직 제로 스크래치 스펀지 수세미, 8개입, 1개",
+      "short": "스카치브라이트 제로 스크래치 수세미 8개",
+      "keywords": "스카치브라이트 제로 스크래치 수세미 스펀지 수세미 8개입",
+      "price": 6990,
+      "listPrice": 16900,
+      "discount": 58,
+      "image": "assets/item48.png",
+      "link": "https://link.coupang.com/a/jHNXycLFWS",
+      "tags": [
+        "주방",
+        "수세미"
+      ]
+    },
+    {
+      "id": 49,
+      "date": "2026-12-23",
+      "name": "유시몰 화이트닝 티엠 치약, 106g, 2개",
+      "short": "유시몰 화이트닝 티엠 치약 2개",
+      "keywords": "유시몰 화이트닝 티엠 치약 미백 치약",
+      "price": 15430,
+      "listPrice": 31800,
+      "discount": 51,
+      "image": "assets/item49.png",
+      "link": "https://link.coupang.com/a/jHNYrTsvRI",
+      "tags": [
+        "뷰티",
+        "치약"
+      ]
+    },
+    {
+      "id": 50,
+      "date": "2026-12-23",
+      "name": "가그린 제로 구강청결제, 1.2L, 2개",
+      "short": "가그린 제로 구강청결제 1.2L 2개",
+      "keywords": "가그린 제로 구강청결제 가글 무알코올 1.2L",
+      "price": 9720,
+      "listPrice": 23800,
+      "discount": 59,
+      "image": "assets/item50.png",
+      "link": "https://link.coupang.com/a/jHNZjsxjIy",
+      "tags": [
+        "생활용품",
+        "구강청결제"
+      ]
+    },
+    {
+      "id": 51,
+      "date": "2026-12-23",
+      "name": "가나 초콜렛 드링크, 190ml, 24개",
+      "short": "가나 초콜렛 드링크 190ml 24개",
+      "keywords": "가나 초콜렛 드링크 초코우유 190ml 24개",
+      "price": 11120,
+      "listPrice": 15900,
+      "discount": 30,
+      "image": "assets/item51.png",
+      "link": "https://link.coupang.com/a/jHN0bD1Op2",
+      "tags": [
+        "식품",
+        "초코우유"
       ]
     }
   ]
