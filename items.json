@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -824,6 +824,86 @@
       "tags": [
         "식품",
         "초코우유"
+      ]
+    },
+    {
+      "id": 52,
+      "date": "2026-12-24",
+      "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
+      "short": "NICESUN 고온 스팀청소기 7in1",
+      "keywords": "NICESUN 나이스썬 스팀청소기 고온 스팀클리너 STM200 7in1",
+      "price": 65450,
+      "listPrice": 148000,
+      "discount": 55,
+      "image": "assets/item52.png",
+      "link": "https://link.coupang.com/a/jJsxzP06w0",
+      "tags": [
+        "가전",
+        "스팀청소기"
+      ]
+    },
+    {
+      "id": 53,
+      "date": "2026-12-24",
+      "name": "달바 화이트 트러플 프라임 인텐시브 세럼 100ml x 2p + 50ml 세트, 1개",
+      "short": "달바 화이트 트러플 세럼 250ml",
+      "keywords": "달바 dAlba 화이트 트러플 프라임 인텐시브 세럼 미스트 세럼",
+      "price": 35530,
+      "listPrice": 121000,
+      "discount": 70,
+      "image": "assets/item53.png",
+      "link": "https://link.coupang.com/a/jJszcY2lfU",
+      "tags": [
+        "뷰티",
+        "세럼"
+      ]
+    },
+    {
+      "id": 54,
+      "date": "2026-12-24",
+      "name": "브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰, 블랙, BT10ANC",
+      "short": "브리츠 ANC 블루투스 헤드폰",
+      "keywords": "브리츠 Britz BT10ANC 헤드폰 노이즈캔슬링 ANC 블루투스",
+      "price": 27900,
+      "listPrice": 59000,
+      "discount": 52,
+      "image": "assets/item54.png",
+      "link": "https://link.coupang.com/a/jJsAyK46vc",
+      "tags": [
+        "모바일",
+        "헤드폰"
+      ]
+    },
+    {
+      "id": 55,
+      "date": "2026-12-24",
+      "name": "곰곰 아메리카노 헤이즐넛, 100개입, 1개, 1g",
+      "short": "곰곰 아메리카노 헤이즐넛 100개입",
+      "keywords": "곰곰 아메리카노 헤이즐넛 스틱커피 커피 100개입",
+      "price": 9590,
+      "listPrice": 17500,
+      "discount": 45,
+      "image": "assets/item55.png",
+      "link": "https://link.coupang.com/a/jJsBK9pa3w",
+      "tags": [
+        "식품",
+        "커피"
+      ]
+    },
+    {
+      "id": 56,
+      "date": "2026-12-24",
+      "name": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+      "short": "마른파이브 히트터치 발열내의 세트",
+      "keywords": "마른파이브 히트터치 기모 발열내의 여성 내복 세트",
+      "price": 12740,
+      "listPrice": 25800,
+      "discount": 50,
+      "image": "assets/item56.png",
+      "link": "https://link.coupang.com/a/jJsC6n1FJI",
+      "tags": [
+        "생활",
+        "의류"
       ]
     }
   ]
