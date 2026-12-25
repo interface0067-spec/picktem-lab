@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -904,6 +904,86 @@
       "tags": [
         "생활",
         "의류"
+      ]
+    },
+    {
+      "id": 57,
+      "date": "2026-12-25",
+      "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 1개",
+      "short": "액츠 퍼펙트 실내건조 액상세제 2.7L",
+      "keywords": "액츠 Actz 퍼펙트 실내건조 액상세제 세탁세제 2.7L 피죤",
+      "price": 7850,
+      "listPrice": 15900,
+      "discount": 50,
+      "image": "assets/item57.png",
+      "link": "https://link.coupang.com/a/jK7zVeiBhc",
+      "tags": [
+        "생활",
+        "세탁세제"
+      ]
+    },
+    {
+      "id": 58,
+      "date": "2026-12-25",
+      "name": "유니레버 썬 식기세척기용 타블렛 세제 베이킹소다 앤 소금 50개입, 500g, 2개",
+      "short": "유니레버 썬 식기세척기 타블렛 100입",
+      "keywords": "유니레버 썬 SUN 식기세척기 타블렛 세제 베이킹소다 소금 50개입",
+      "price": 12500,
+      "listPrice": 41800,
+      "discount": 70,
+      "image": "assets/item58.png",
+      "link": "https://link.coupang.com/a/jK7BqrxDyK",
+      "tags": [
+        "주방",
+        "식기세척기세제"
+      ]
+    },
+    {
+      "id": 59,
+      "date": "2026-12-25",
+      "name": "오랄비 크로스액션 탁월한 세정력 칫솔, 6개입, 2개",
+      "short": "오랄비 크로스액션 칫솔 12개",
+      "keywords": "오랄비 Oral-B 크로스액션 칫솔 6개입 구강케어",
+      "price": 15990,
+      "listPrice": 28500,
+      "discount": 43,
+      "image": "assets/item59.png",
+      "link": "https://link.coupang.com/a/jK7CDEVsI0",
+      "tags": [
+        "생활",
+        "칫솔"
+      ]
+    },
+    {
+      "id": 60,
+      "date": "2026-12-25",
+      "name": "라세르 스마트폰 터치 기모 스포츠 방한 장갑",
+      "short": "라세르 스마트폰 터치 기모 장갑",
+      "keywords": "라세르 LASERRE 스마트폰 터치 기모 방한 장갑 겨울",
+      "price": 8900,
+      "listPrice": 40000,
+      "discount": 78,
+      "image": "assets/item60.png",
+      "link": "https://link.coupang.com/a/jK7FilF5HM",
+      "tags": [
+        "패션",
+        "방한장갑"
+      ]
+    },
+    {
+      "id": 61,
+      "date": "2026-12-25",
+      "name": "샤오미 Xiaomi 레드미 스마트워치 6, 실버 그레이, 52.58mm, GPS + 블루투스",
+      "short": "샤오미 레드미 스마트워치 6",
+      "keywords": "샤오미 Xiaomi 레드미 스마트워치 6 Redmi Watch 6 GPS 블루투스",
+      "price": 111800,
+      "listPrice": 269000,
+      "discount": 58,
+      "image": "assets/item61.png",
+      "link": "https://link.coupang.com/a/jK7GFvWl7A",
+      "tags": [
+        "모바일",
+        "스마트워치"
       ]
     }
   ]
