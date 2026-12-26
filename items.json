@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -984,6 +984,86 @@
       "tags": [
         "모바일",
         "스마트워치"
+      ]
+    },
+    {
+      "id": 62,
+      "date": "2026-12-26",
+      "name": "락앤락 튼튼한 빨래건조대, 블랙",
+      "short": "락앤락 튼튼한 빨래건조대",
+      "keywords": "락앤락 빨래건조대 튼튼한 Y자 접이식 철제 대형",
+      "price": 29710,
+      "listPrice": 45000,
+      "discount": 33,
+      "image": "assets/item62.png",
+      "link": "https://link.coupang.com/a/jML7GSwZhY",
+      "tags": [
+        "생활",
+        "빨래건조대"
+      ]
+    },
+    {
+      "id": 63,
+      "date": "2026-12-26",
+      "name": "하늬홈 간편한끼 전자레인지 냉동밥 용기, 320ml, 5개",
+      "short": "하늬홈 간편한끼 냉동밥 용기 5개",
+      "keywords": "하늬홈 간편한끼 전자레인지 냉동밥 용기 320ml",
+      "price": 13200,
+      "listPrice": 23900,
+      "discount": 44,
+      "image": "assets/item63.png",
+      "link": "https://link.coupang.com/a/jML9rSsCdg",
+      "tags": [
+        "주방",
+        "냉동밥용기"
+      ]
+    },
+    {
+      "id": 64,
+      "date": "2026-12-26",
+      "name": "해태htb 갈배사이다 제로, 355ml, 24개",
+      "short": "해태 갈배사이다 제로 24캔",
+      "keywords": "해태 갈배사이다 제로 355ml 제로사이다 탄산음료",
+      "price": 9690,
+      "listPrice": 19900,
+      "discount": 51,
+      "image": "assets/item64.png",
+      "link": "https://link.coupang.com/a/jMMaG1tsei",
+      "tags": [
+        "음료",
+        "제로사이다"
+      ]
+    },
+    {
+      "id": 65,
+      "date": "2026-12-26",
+      "name": "홈럭스 때타올 TPU 샤워장갑 목욕 때밀이 각질관리 고탄성 샤워글러브, 1개, 1개입, 스카이 블루",
+      "short": "홈럭스 때타올 TPU 샤워장갑",
+      "keywords": "홈럭스 때타올 TPU 샤워장갑 때밀이 각질관리 샤워글러브",
+      "price": 11900,
+      "listPrice": 48100,
+      "discount": 75,
+      "image": "assets/item65.png",
+      "link": "https://link.coupang.com/a/jMMcpXB4bk",
+      "tags": [
+        "생활",
+        "목욕용품"
+      ]
+    },
+    {
+      "id": 66,
+      "date": "2026-12-26",
+      "name": "휠라 방한 귀마개, 화이트, 1개",
+      "short": "휠라 방한 귀마개 화이트",
+      "keywords": "휠라 방한 귀마개 겨울 귀도리",
+      "price": 4990,
+      "listPrice": 15900,
+      "discount": 68,
+      "image": "assets/item66.png",
+      "link": "https://link.coupang.com/a/jMMdHWQhxc",
+      "tags": [
+        "패션",
+        "방한귀마개"
       ]
     }
   ]
