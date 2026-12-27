@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -1064,6 +1064,86 @@
       "tags": [
         "패션",
         "방한귀마개"
+      ]
+    },
+    {
+      "id": 67,
+      "date": "2026-12-27",
+      "name": "한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지, 1개",
+      "short": "한일라이프 자석 양문형 방풍비닐",
+      "keywords": "한일라이프 방풍비닐 자석양문형 방풍커튼 현관 방풍막",
+      "price": 15640,
+      "listPrice": 37900,
+      "discount": 58,
+      "image": "assets/item67.png",
+      "link": "https://link.coupang.com/a/jOrgc8hLvo",
+      "tags": [
+        "생활",
+        "방풍비닐"
+      ]
+    },
+    {
+      "id": 68,
+      "date": "2026-12-27",
+      "name": "프레시몬 컷팅 파인애플 스틱, 1kg, 1개",
+      "short": "프레시몬 컷팅 파인애플 스틱 1kg",
+      "keywords": "프레시몬 컷팅 파인애플 스틱 1kg 냉장 과일",
+      "price": 7970,
+      "listPrice": 10970,
+      "discount": 27,
+      "image": "assets/item68.png",
+      "link": "https://link.coupang.com/a/jOrhLSeB3c",
+      "tags": [
+        "식품",
+        "과일"
+      ]
+    },
+    {
+      "id": 69,
+      "date": "2026-12-27",
+      "name": "비플레인 녹두 약산성 클렌징폼 120ml + 80ml 기획세트, 200ml, 1세트",
+      "short": "비플레인 녹두 약산성 클렌징폼",
+      "keywords": "비플레인 녹두 약산성 클렌징폼 모공 세안제",
+      "price": 14860,
+      "listPrice": 35000,
+      "discount": 57,
+      "image": "assets/item69.png",
+      "link": "https://link.coupang.com/a/jOriZ8tCQC",
+      "tags": [
+        "뷰티",
+        "클렌징폼"
+      ]
+    },
+    {
+      "id": 70,
+      "date": "2026-12-27",
+      "name": "코카콜라 오리지널, 300ml, 24개",
+      "short": "코카콜라 오리지널 300ml 24개",
+      "keywords": "코카콜라 오리지널 300ml 24캔 탄산음료",
+      "price": 15410,
+      "listPrice": 25900,
+      "discount": 40,
+      "image": "assets/item70.png",
+      "link": "https://link.coupang.com/a/jOrkDfaXFk",
+      "tags": [
+        "음료",
+        "콜라"
+      ]
+    },
+    {
+      "id": 71,
+      "date": "2026-12-27",
+      "name": "Romeooera 대나무섬유 대나무숯 경추베개 인체공학 3D 입체 지퍼형커버 목지지 기능성베개 옆으로자는베개 통기성 사계절 수면베개 부드러운 촉감 탄탄한 복원력 목편한 숙면베개, 3개, 대나무숯 혼방 베개",
+      "short": "Romeooera 대나무숯 경추베개 3개",
+      "keywords": "경추베개 대나무숯 기능성베개 3개세트 목베개",
+      "price": 22060,
+      "listPrice": 164280,
+      "discount": 86,
+      "image": "assets/item71.png",
+      "link": "https://link.coupang.com/a/jOrniQjVe0",
+      "tags": [
+        "생활",
+        "베개"
       ]
     }
   ]
