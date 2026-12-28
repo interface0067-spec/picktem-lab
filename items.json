@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -1144,6 +1144,86 @@
       "tags": [
         "생활",
         "베개"
+      ]
+    },
+    {
+      "id": 72,
+      "date": "2026-12-28",
+      "name": "타이탄워크 에어홀 안면 방한마스크 김서림방지 기모",
+      "short": "타이탄워크 에어홀 방한마스크",
+      "keywords": "타이탄워크 에어홀 안면 방한마스크 김서림방지 기모",
+      "price": 18900,
+      "listPrice": 42900,
+      "discount": 56,
+      "image": "assets/item72.png",
+      "link": "https://link.coupang.com/a/jP6BEAhas8",
+      "tags": [
+        "패션",
+        "방한마스크"
+      ]
+    },
+    {
+      "id": 73,
+      "date": "2026-12-28",
+      "name": "이노벨런스 기능성 아치 쿠션 깔창",
+      "short": "이노벨런스 아치 쿠션 깔창",
+      "keywords": "이노벨런스 기능성 아치 쿠션 깔창",
+      "price": 9800,
+      "listPrice": 60000,
+      "discount": 84,
+      "image": "assets/item73.png",
+      "link": "https://link.coupang.com/a/jP6DHv5TJQ",
+      "tags": [
+        "패션",
+        "깔창"
+      ]
+    },
+    {
+      "id": 74,
+      "date": "2026-12-28",
+      "name": "파워에이드 제로, 600ml, 20개",
+      "short": "파워에이드 제로 600ml 20개",
+      "keywords": "파워에이드 제로 600ml 20개 이온음료",
+      "price": 14890,
+      "listPrice": 29400,
+      "discount": 49,
+      "image": "assets/item74.png",
+      "link": "https://link.coupang.com/a/jP6se1pcYe",
+      "tags": [
+        "음료",
+        "이온음료"
+      ]
+    },
+    {
+      "id": 75,
+      "date": "2026-12-28",
+      "name": "설향 딸기 대과, 500g, 1개",
+      "short": "설향 딸기 대과 500g",
+      "keywords": "설향 딸기 대과 500g 제철 딸기",
+      "price": 12570,
+      "listPrice": 13570,
+      "discount": 7,
+      "image": "assets/item75.png",
+      "link": "https://link.coupang.com/a/jP6GA1rZ4C",
+      "tags": [
+        "식품",
+        "딸기"
+      ]
+    },
+    {
+      "id": 76,
+      "date": "2026-12-28",
+      "name": "귤탐 당도선별 11Brix 감귤, 2kg(로열과), 1개",
+      "short": "귤탐 당도선별 11Brix 감귤 2kg",
+      "keywords": "귤탐 당도선별 11Brix 감귤 2kg 로열과",
+      "price": 12990,
+      "listPrice": 20900,
+      "discount": 37,
+      "image": "assets/item76.png",
+      "link": "https://link.coupang.com/a/jP6I02xoPY",
+      "tags": [
+        "식품",
+        "감귤"
       ]
     }
   ]
