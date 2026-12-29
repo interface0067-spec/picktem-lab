@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -1224,6 +1224,86 @@
       "tags": [
         "식품",
         "감귤"
+      ]
+    },
+    {
+      "id": 77,
+      "date": "2026-12-29",
+      "name": "듀이트리 울트라 S4 인텐시브 스네일 크림, 80ml, 1개",
+      "short": "듀이트리 울트라 S4 스네일 크림 80ml",
+      "keywords": "듀이트리 스네일 크림 울트라 S4 인텐시브 달팽이 크림 80ml",
+      "price": 8580,
+      "listPrice": 38000,
+      "discount": 77,
+      "image": "assets/item77.png",
+      "link": "https://link.coupang.com/a/jRLlSHwE7E",
+      "tags": [
+        "뷰티",
+        "크림"
+      ]
+    },
+    {
+      "id": 78,
+      "date": "2026-12-29",
+      "name": "르몽스 먼지없는 알러지케어 차렵이불 세트",
+      "short": "르몽스 먼지없는 알러지케어 차렵이불 세트",
+      "keywords": "르몽스 차렵이불 알러지케어 먼지없는 이불 세트 겨울침구",
+      "price": 47120,
+      "listPrice": 77670,
+      "discount": 39,
+      "image": "assets/item78.png",
+      "link": "https://link.coupang.com/a/jRLozPsTf2",
+      "tags": [
+        "침구",
+        "겨울"
+      ]
+    },
+    {
+      "id": 79,
+      "date": "2026-12-29",
+      "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 크림 2.0, 1.18L, 1개",
+      "short": "스탠리 퀜처 H2.0 텀블러 1.18L (크림)",
+      "keywords": "스탠리 퀀처 퀜처 H2.0 텀블러 1.18L 크림 빨대 텀블러",
+      "price": 29550,
+      "listPrice": 64000,
+      "discount": 53,
+      "image": "assets/item79.png",
+      "link": "https://link.coupang.com/a/jRLqU8W5LM",
+      "tags": [
+        "주방",
+        "텀블러"
+      ]
+    },
+    {
+      "id": 80,
+      "date": "2026-12-29",
+      "name": "도블레 국산 특허받은 칼집나지 않는 항균도마, 블루그레이, 1개",
+      "short": "도블레 칼집나지 않는 항균도마",
+      "keywords": "도블레 항균 도마 칼집나지않는 국산 도마 블루그레이",
+      "price": 10050,
+      "listPrice": 32000,
+      "discount": 68,
+      "image": "assets/item80.png",
+      "link": "https://link.coupang.com/a/jRLsUcDaZU",
+      "tags": [
+        "주방",
+        "도마"
+      ]
+    },
+    {
+      "id": 81,
+      "date": "2026-12-29",
+      "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
+      "short": "순샘 베이킹소다 피톤치드향 주방세제 리필 1.4L 3개",
+      "keywords": "순샘 베이킹소다 주방세제 피톤치드 리필 1.4L 3개",
+      "price": 6280,
+      "listPrice": 20700,
+      "discount": 69,
+      "image": "assets/item81.png",
+      "link": "https://link.coupang.com/a/jRLvdtwhuS",
+      "tags": [
+        "주방",
+        "세제"
       ]
     }
   ]
