@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -1304,6 +1304,86 @@
       "tags": [
         "주방",
         "세제"
+      ]
+    },
+    {
+      "id": 82,
+      "date": "2026-12-30",
+      "name": "해피콜 늘담 티타늄 IH 가마솥, 16cm, 블랙, 1개",
+      "short": "해피콜 늘담 티타늄 IH 가마솥 16cm",
+      "keywords": "해피콜 가마솥 늘담 티타늄 IH 가마솥 16cm",
+      "price": 24900,
+      "listPrice": 121400,
+      "discount": 79,
+      "image": "assets/item82.png",
+      "link": "https://link.coupang.com/a/jTp1LmWsjQ",
+      "tags": [
+        "주방",
+        "가마솥"
+      ]
+    },
+    {
+      "id": 83,
+      "date": "2026-12-30",
+      "name": "바세린 유니레버 바디 밤 오리지널 젤리 스틱, 15g, 2개",
+      "short": "바세린 바디 밤 오리지널 젤리 스틱 15g 2개",
+      "keywords": "바세린 바디 밤 젤리 스틱 15g 2개 무향",
+      "price": 6900,
+      "listPrice": 11800,
+      "discount": 41,
+      "image": "assets/item83.png",
+      "link": "https://link.coupang.com/a/jTp3ENLwGG",
+      "tags": [
+        "뷰티",
+        "보습"
+      ]
+    },
+    {
+      "id": 84,
+      "date": "2026-12-30",
+      "name": "아띠홈 밀프렙 1단 도시락, 크림 + 버터, 8개",
+      "short": "아띠홈 밀프렙 1단 도시락 8개 세트",
+      "keywords": "아띠홈 밀프렙 도시락 용기 1단 8개",
+      "price": 11900,
+      "listPrice": 19900,
+      "discount": 40,
+      "image": "assets/item84.png",
+      "link": "https://link.coupang.com/a/jTp7JKHMEm",
+      "tags": [
+        "주방",
+        "도시락"
+      ]
+    },
+    {
+      "id": 85,
+      "date": "2026-12-30",
+      "name": "오뚜기 X.O.교자 새우&홍게살 (냉동), 1.008kg, 1개",
+      "short": "오뚜기 X.O.교자 새우&홍게살 1.008kg",
+      "keywords": "오뚜기 XO교자 새우 홍게살 만두 1kg",
+      "price": 8980,
+      "listPrice": 12410,
+      "discount": 27,
+      "image": "assets/item85.png",
+      "link": "https://link.coupang.com/a/jTp6xUJaPQ",
+      "tags": [
+        "식품",
+        "만두"
+      ]
+    },
+    {
+      "id": 86,
+      "date": "2026-12-30",
+      "name": "조지아 저당라떼 커피, 470ml, 24개",
+      "short": "조지아 저당라떼 커피 470ml 24개",
+      "keywords": "조지아 저당라떼 커피 470ml 24개",
+      "price": 20170,
+      "listPrice": 46000,
+      "discount": 56,
+      "image": "assets/item86.png",
+      "link": "https://link.coupang.com/a/jTp5imhyfI",
+      "tags": [
+        "음료",
+        "커피"
       ]
     }
   ]
