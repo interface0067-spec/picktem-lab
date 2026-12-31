@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -1384,6 +1384,86 @@
       "tags": [
         "음료",
         "커피"
+      ]
+    },
+    {
+      "id": 87,
+      "date": "2026-12-31",
+      "name": "키루에 의자 컴퓨터의자 책상의자 사무용의자푹신한 메쉬 의자, 그레이",
+      "short": "키루에 메쉬 컴퓨터 의자 (그레이)",
+      "keywords": "키루에 의자 컴퓨터의자 사무용의자 책상의자 메쉬",
+      "price": 41800,
+      "listPrice": 81100,
+      "discount": 48,
+      "image": "assets/item87.png",
+      "link": "https://link.coupang.com/a/jU4OjU1Jwi",
+      "tags": [
+        "가구",
+        "의자"
+      ]
+    },
+    {
+      "id": 88,
+      "date": "2026-12-31",
+      "name": "이롬 황성주 박사의 국산콩 두유 검은콩, 190ml, 24개",
+      "short": "이롬 국산콩 검은콩 두유 190ml 24개",
+      "keywords": "이롬 황성주 국산콩 두유 검은콩 190ml 24개",
+      "price": 9860,
+      "listPrice": 26900,
+      "discount": 63,
+      "image": "assets/item88.png",
+      "link": "https://link.coupang.com/a/jU4QxE1oTk",
+      "tags": [
+        "음료",
+        "두유"
+      ]
+    },
+    {
+      "id": 89,
+      "date": "2026-12-31",
+      "name": "티피링크 AC1200 와이파이 증폭기, RE305, 1개",
+      "short": "티피링크 AC1200 와이파이 증폭기 RE305",
+      "keywords": "티피링크 TP-Link 와이파이 증폭기 익스텐더 RE305",
+      "price": 18900,
+      "listPrice": 24900,
+      "discount": 24,
+      "image": "assets/item89.png",
+      "link": "https://link.coupang.com/a/jU4RToAVDo",
+      "tags": [
+        "전자기기",
+        "공유기"
+      ]
+    },
+    {
+      "id": 90,
+      "date": "2026-12-31",
+      "name": "차돌양지 샤브샤브 (냉동), 700g, 1개",
+      "short": "차돌양지 샤브샤브 냉동 700g",
+      "keywords": "차돌양지 샤브샤브 냉동 소고기 700g",
+      "price": 13600,
+      "listPrice": 19780,
+      "discount": 31,
+      "image": "assets/item90.png",
+      "link": "https://link.coupang.com/a/jU4Tu02Da8",
+      "tags": [
+        "식품",
+        "축산"
+      ]
+    },
+    {
+      "id": 91,
+      "date": "2026-12-31",
+      "name": "명천 든든 2026년산 햅쌀 미호쌀 특등급, 1개, 10kg",
+      "short": "명천 든든 2026년산 미호쌀 특등급 10kg",
+      "keywords": "명천 든든 미호쌀 햅쌀 2026년산 특등급 10kg",
+      "price": 30900,
+      "listPrice": 40000,
+      "discount": 22,
+      "image": "assets/item91.png",
+      "link": "https://link.coupang.com/a/jU4UNYSQea",
+      "tags": [
+        "식품",
+        "쌀"
       ]
     }
   ]
