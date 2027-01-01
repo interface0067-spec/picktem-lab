@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "channel": {
     "youtube": "https://www.youtube.com/@picktem_lab_kr",
     "instagram": "https://www.instagram.com/picktem_lab_kr"
@@ -1464,6 +1464,86 @@
       "tags": [
         "식품",
         "쌀"
+      ]
+    },
+    {
+      "id": 92,
+      "date": "2027-01-01",
+      "name": "깨끗한나라 데일리 천연펄프 키친타월, 8롤, 1개",
+      "short": "깨끗한나라 데일리 천연펄프 키친타월 8롤",
+      "keywords": "깨끗한나라 키친타월 천연펄프 8롤 주방타올",
+      "price": 6060,
+      "listPrice": 8500,
+      "discount": 28,
+      "image": "assets/item92.png",
+      "link": "https://link.coupang.com/a/jWJ21p8G16",
+      "tags": [
+        "생활용품",
+        "키친타월"
+      ]
+    },
+    {
+      "id": 93,
+      "date": "2027-01-01",
+      "name": "바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이, 25cm, 1개",
+      "short": "바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이 25cm",
+      "keywords": "바이탈플랜트 인덕션 롤팬 프라이팬 25cm",
+      "price": 98000,
+      "listPrice": 399000,
+      "discount": 75,
+      "image": "assets/item93.png",
+      "link": "https://link.coupang.com/a/jWJ4CKec1c",
+      "tags": [
+        "주방용품",
+        "프라이팬"
+      ]
+    },
+    {
+      "id": 94,
+      "date": "2027-01-01",
+      "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품, 1개, 2.5L",
+      "short": "퍼실 딥클린 라벤더젤 드럼용 2.5L",
+      "keywords": "퍼실 딥클린 라벤더젤 드럼용 액체세제 2.5L",
+      "price": 12240,
+      "listPrice": 31900,
+      "discount": 61,
+      "image": "assets/item94.png",
+      "link": "https://link.coupang.com/a/jWJ6qkOHaC",
+      "tags": [
+        "생활용품",
+        "세제"
+      ]
+    },
+    {
+      "id": 95,
+      "date": "2027-01-01",
+      "name": "뷰카 센트 클래식 대용량 디퓨저 선물세트, 아쿠아키스, 510ml, 2개",
+      "short": "뷰카 센트 클래식 디퓨저 선물세트 510ml 2개",
+      "keywords": "뷰카 센트 클래식 디퓨저 선물세트 아쿠아키스",
+      "price": 12670,
+      "listPrice": 31200,
+      "discount": 59,
+      "image": "assets/item95.png",
+      "link": "https://link.coupang.com/a/jWJ7XpyQai",
+      "tags": [
+        "생활용품",
+        "디퓨저"
+      ]
+    },
+    {
+      "id": 96,
+      "date": "2027-01-01",
+      "name": "곰곰 제대로 만든 병천식 얼큰순대국, 500g, 2개",
+      "short": "곰곰 병천식 얼큰순대국 500g 2개",
+      "keywords": "곰곰 병천식 얼큰순대국 순댓국 500g",
+      "price": 6890,
+      "listPrice": 10680,
+      "discount": 35,
+      "image": "assets/item96.png",
+      "link": "https://link.coupang.com/a/jWJ9cK2e5s",
+      "tags": [
+        "식품",
+        "간편식"
       ]
     }
   ]
